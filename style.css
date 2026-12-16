@@ -1,3 +1,10 @@
-p {
-  color: blue;
+#img01 {
+  float: left;
+}
+#cry {
+  width: 400px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  padding: 10px;
 }
