@@ -10,3 +10,25 @@ questionInput.addEventListener("input", function () {
     shadowBox.style.transform = "translateX(0px)";
   }
 });
+
+document.addEventListener("keydown", function (event){
+
+  if (event.ctrlKey){
+
+     event.preventDefault();
+
+  }
+
+  if(event.keyCode == 123){
+
+     event.preventDefault();
+
+  }
+
+})
+
+document.addEventListener('contextmenu', 
+
+     event => event.preventDefault() 
+
+)
