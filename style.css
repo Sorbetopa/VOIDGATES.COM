@@ -1,10 +1,45 @@
 #img01 {
   float: left;
 }
+
 #cry {
   width: 400px;
   justify-content: center;
   align-items: center;
   display: flex;
   padding: 10px;
+}
+
+#notice {
+  font-weight: 900;
+}
+
+.greet {
+  position: relative;
+  top: 40px;
+}
+
+.disc {
+  color: red;
+  font-weight: 1000;
+}
+#c {
+  position: relative;
+  top: 170px;
+  left: -400px;
+}
+
+.b {
+  position: absolute;
+  top: 800px;
+  left: 70px;
+  background-color: black;
+}
+
+#shadowbox {
+  width: 120px;
+  height: 120px;
+  background: #ffffff;
+  transform: translateX(0px);
+  transition: transform 1s ease;
 }
