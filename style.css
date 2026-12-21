@@ -43,3 +43,28 @@
   transform: translateX(0px);
   transition: transform 1s ease;
 }
+
+#optimise {
+  position: absolute;
+  width: 1140px;
+  margin: 0;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#check {
+  color: rgba(0,0,0,0);
+}
+
+@media (max-width: 768px) {
+  #optimise {
+    display: none;
+  }
+  #check {
+    color: rgba(0,0,0,1);
+  }
+}
